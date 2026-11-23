@@ -27,6 +27,7 @@ for i in range(len(embeddings)):
 print(scores)
 
 best = np.argmax(scores)
+print(best)
 print(docs[best])
 
 # embedding gemma 2 270 milyon parametreli yalnızca metin embdeding yapan bir model kullandım.

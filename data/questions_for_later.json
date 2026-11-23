@@ -1,0 +1,72 @@
+[
+  {
+    "id": "tr_01",
+    "lang": "tr",
+    "type": "direct",
+    "question": "Uçağım geç kaldı, otel hakkım var mı?",
+    "answer_span": "iç hat uçuşlar için 100 Avro"
+  },
+  {
+    "id": "tr_02",
+    "lang": "tr",
+    "type": "paraphrase",
+    "question": "Uçuşum iptal oldu, para iadesi alabilir miyim?",
+    "answer_span": "en geç yedi gün içinde iade edilmesi"
+  },
+  {
+    "id": "tr_03",
+    "lang": "tr",
+    "type": "reasoning",
+    "question": "Uçuşum 12 saat ertelenmiş, bunun bir cezası yok mu?",
+    "answer_span": null
+  },
+  {
+    "id": "tr_04",
+    "lang": "tr",
+    "type": "paraphrase",
+    "question": "Business bilet aldım ama beni ekonomiye oturttular, param geri verilir mi?",
+    "answer_span": "daha alt bir hizmet sınıfına yerleştirilmesi"
+  },
+  {
+    "id": "en_01",
+    "lang": "en",
+    "type": "direct",
+    "question": "İç hat uçuşlarında tazminat ne kadar?",
+    "answer_span": "iç hat uçuşlar için 100 Avro"
+  },
+  {
+    "id": "en_02",
+    "lang": "en",
+    "type": "paraphrase",
+    "question": "?",
+    "answer_span": null
+  },
+  {
+    "id": "en_03",
+    "lang": "en",
+    "type": "paraphrase",
+    "question": "?",
+    "answer_span": null
+  },
+    {
+    "id": "fr_01",
+    "lang": "fr",
+    "type": "direct",
+    "question": "İç hat uçuşlarında tazminat ne kadar?",
+    "answer_span": "iç hat uçuşlar için 100 Avro"
+  },
+  {
+    "id": "fr_02",
+    "lang": "fr",
+    "type": "paraphrase",
+    "question": "?",
+    "answer_span": null
+  },
+  {
+    "id": "fr_03",
+    "lang": "fr",
+    "type": "paraphrase",
+    "question": "?",
+    "answer_span": null
+  }
+]

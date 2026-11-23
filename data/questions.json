@@ -1,0 +1,221 @@
+[
+  {
+    "id": "tr_01",
+    "lang": "tr",
+    "type": "direct",
+    "question": "Uçuş iptali en az ne kadar önceden bildirilirse tazminat ödenmez?",
+    "answer_span": "en az iki hafta öncesinde iptalden"
+  },
+  {
+    "id": "tr_02",
+    "lang": "tr",
+    "type": "direct",
+    "question": "3500 kilometreden uzun bir uçuşta tazminat tutarı ne kadardır?",
+    "answer_span": "3500 kilometreden daha uzun uçuşlar için 600 Avro"
+  },
+  {
+    "id": "tr_03",
+    "lang": "tr",
+    "type": "direct",
+    "question": "Check-in için saat belirtilmemişse en geç ne zaman havalimanında olmalıyım?",
+    "answer_span": "en geç kırk beş dakika önce"
+  },
+  {
+    "id": "tr_04",
+    "lang": "tr",
+    "type": "paraphrase",
+    "question": "Uçuşum iptal oldu, paramı geri alabilir miyim?",
+    "answer_span": "en geç yedi gün içinde iade edilmesi"
+  },
+  {
+    "id": "tr_05",
+    "lang": "tr",
+    "type": "paraphrase",
+    "question": "Business bilet aldım ama beni ekonomiye oturttular, param geri verilir mi?",
+    "answer_span": "daha alt bir hizmet sınıfına yerleştirmesi"
+  },
+  {
+    "id": "tr_06",
+    "lang": "tr",
+    "type": "paraphrase",
+    "question": "Beni business'a geçirdiler, aradaki farkı ödemem gerekir mi?",
+    "answer_span": "herhangi bir ek ödeme talep edemez"
+  },
+  {
+    "id": "tr_07",
+    "lang": "tr",
+    "type": "paraphrase",
+    "question": "Uçuşum ertesi güne kaldı, geceyi nerede geçireceğim? Otel veriyorlar mı?",
+    "answer_span": "otelde veya uygun bir konaklama tesisinde"
+  },
+  {
+    "id": "tr_08",
+    "lang": "tr",
+    "type": "paraphrase",
+    "question": "Havalimanında bekliyorum ve ailemi aramam lazım, havayolu bunu karşılıyor mu?",
+    "answer_span": "iki telefon görüşmesi, faks mesajı veya e-posta"
+  },
+  {
+    "id": "tr_09",
+    "lang": "tr",
+    "type": "reasoning",
+    "question": "Uçuşum 12 saat ertelenmiş, bunun bir cezası yok mu?",
+    "answer_span": null
+  },
+  {
+    "id": "tr_10",
+    "lang": "tr",
+    "type": "unanswerable",
+    "question": "Air China'nın Şanghay–Moskova uçuşu iptal olursa ne kadar tazminat alırım?",
+    "answer_span": null
+  },
+  {
+    "id": "tr_only_01",
+    "lang": "tr",
+    "type": "direct",
+    "question": "İç hat uçuşlarında tazminat ne kadar?",
+    "answer_span": "iç hat uçuşlar için 100 Avro"
+  },
+
+  {
+    "id": "fr_01",
+    "lang": "fr",
+    "type": "direct",
+    "question": "Combien de temps à l'avance une annulation doit-elle être annoncée pour qu'aucune indemnisation ne soit due ?",
+    "answer_span": "au moins deux semaines avant l'heure"
+  },
+  {
+    "id": "fr_02",
+    "lang": "fr",
+    "type": "direct",
+    "question": "Quel est le montant de l'indemnisation pour un vol de plus de 3500 kilomètres ?",
+    "answer_span": "600 euros pour tous les vols"
+  },
+  {
+    "id": "fr_03",
+    "lang": "fr",
+    "type": "direct",
+    "question": "Si aucune heure d'enregistrement n'est indiquée, quand dois-je me présenter au plus tard ?",
+    "answer_span": "au plus tard quarante-cinq minutes"
+  },
+  {
+    "id": "fr_04",
+    "lang": "fr",
+    "type": "paraphrase",
+    "question": "Mon vol a été annulé, est-ce que je peux récupérer mon argent ?",
+    "answer_span": "le remboursement du billet, dans un délai"
+  },
+  {
+    "id": "fr_05",
+    "lang": "fr",
+    "type": "paraphrase",
+    "question": "J'avais un billet en business mais on m'a mis en éco, est-ce qu'on me rembourse ?",
+    "answer_span": "dans une classe inférieure à celle"
+  },
+  {
+    "id": "fr_06",
+    "lang": "fr",
+    "type": "paraphrase",
+    "question": "On m'a surclassé en business, est-ce que je dois payer la différence ?",
+    "answer_span": "il ne peut réclamer aucun supplément"
+  },
+  {
+    "id": "fr_07",
+    "lang": "fr",
+    "type": "paraphrase",
+    "question": "Mon vol est reporté au lendemain, où est-ce que je vais dormir ? On me donne un hôtel ?",
+    "answer_span": "un hébergement à l'hôtel"
+  },
+  {
+    "id": "fr_08",
+    "lang": "fr",
+    "type": "paraphrase",
+    "question": "J'attends à l'aéroport et je dois appeler ma famille, est-ce que la compagnie prend ça en charge ?",
+    "answer_span": "deux appels téléphoniques"
+  },
+  {
+    "id": "fr_09",
+    "lang": "fr",
+    "type": "reasoning",
+    "question": "Mon vol a 12 heures de retard, la compagnie ne doit pas me dédommager ?",
+    "answer_span": null
+  },
+  {
+    "id": "fr_10",
+    "lang": "fr",
+    "type": "unanswerable",
+    "question": "Si le vol Shanghai–Moscou d'Air China est annulé, combien d'indemnisation vais-je recevoir ?",
+    "answer_span": null
+  },
+
+  {
+    "id": "en_01",
+    "lang": "en",
+    "type": "direct",
+    "question": "How far in advance must a cancellation be announced for no compensation to be owed?",
+    "answer_span": "at least two weeks before the scheduled time"
+  },
+  {
+    "id": "en_02",
+    "lang": "en",
+    "type": "direct",
+    "question": "What is the compensation amount for a flight longer than 3500 kilometres?",
+    "answer_span": "EUR 600 for all flights not falling under"
+  },
+  {
+    "id": "en_03",
+    "lang": "en",
+    "type": "direct",
+    "question": "If no check-in time is given, what is the latest I can show up?",
+    "answer_span": "not later than 45 minutes before"
+  },
+  {
+    "id": "en_04",
+    "lang": "en",
+    "type": "paraphrase",
+    "question": "My flight got cancelled, can I get my money back?",
+    "answer_span": "reimbursement within seven days"
+  },
+  {
+    "id": "en_05",
+    "lang": "en",
+    "type": "paraphrase",
+    "question": "I paid for business but they put me in economy, do I get a refund?",
+    "answer_span": "places a passenger in a class lower"
+  },
+  {
+    "id": "en_06",
+    "lang": "en",
+    "type": "paraphrase",
+    "question": "They moved me up to business, do I have to pay the difference?",
+    "answer_span": "may not request any supplementary payment"
+  },
+  {
+    "id": "en_07",
+    "lang": "en",
+    "type": "paraphrase",
+    "question": "My flight was pushed to the next day, where am I supposed to sleep? Do they give me a hotel?",
+    "answer_span": "hotel accommodation in cases"
+  },
+  {
+    "id": "en_08",
+    "lang": "en",
+    "type": "paraphrase",
+    "question": "I'm stuck at the airport and need to call my family, does the airline cover that?",
+    "answer_span": "two telephone calls, telex or fax messages"
+  },
+  {
+    "id": "en_09",
+    "lang": "en",
+    "type": "reasoning",
+    "question": "My flight is 12 hours late, isn't the airline supposed to compensate me?",
+    "answer_span": null
+  },
+  {
+    "id": "en_10",
+    "lang": "en",
+    "type": "unanswerable",
+    "question": "If Air China's Shanghai–Moscow flight is cancelled, how much compensation will I get?",
+    "answer_span": null
+  }
+]

@@ -61,8 +61,8 @@ if __name__ == "__main__":
     # en: 63
     # fr: 70
     # tr: 50
-    # the more chunks there are, the more it is harder to find the correct chunk. 
-    # we must note for future that, if any inconsistencies to be found, this might be related to chunk amount
+    # the more chunks there are, the harder it gets to find the correct chunk. 
+    # we must note for future, that if any inconsistencies to be found, this might be related to chunk amount
     # and not to language itself. 
 
     for lang, chunk_list in chunks.items():
