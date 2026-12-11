@@ -68,7 +68,9 @@ For each miss, we located the gold chunk (the correct one containing the span) a
 ### Other observations:
 - **Lexical pull:** `fr_08` asks whether the airline "prend ça en charge",
 > *J'attends à l'aéroport et je dois appeler ma famille, est-ce que la compagnie prend ça en charge ?* 
+
 and retrieves a chunk containing *"prend à sa charge les frais de transfert"*: a match on wording but not on the meaning. 
+
 - I was fearful that EU recitals would effect the ranking by replacing articles themselves but that did not happen.
 
  ## Limitations:
