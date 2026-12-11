@@ -71,7 +71,7 @@ For each miss, we located the gold chunk (the correct one containing the span) a
 and retrieves a chunk containing *"prend à sa charge les frais de transfert"*: a match on wording but not on the meaning. 
 - I was fearful that EU recitals would effect the ranking by replacing articles themselves but that did not happen.
 
-## Limitations:
+ ## Limitations:
 - Small evaluation set: 8-9 answerable questions per language. One question has too many weights so differences in languages are not statiscally meaningful at this stage.
 - Question authorship: as mentioned before, the questions were prepared to be answerable and this sure effects the score of retrieval compared to real life scenarios. However, this is v1 and not the final project.
 - Model size compound: I've used two models locally but they are not similer in size. `bge-m3`, which is the more successful model here, has 2x the parameters of `embeddingggemma-2 text model (270m)`. This work cannot separate the effect of size from the effect of training data (which is too small).
