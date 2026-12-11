@@ -3,6 +3,9 @@ import numpy as np
 from embed import embed_texts, build_embeddings, MODEL
 from chunking import load_chunks
 
+# change this later!!
+MODEL = "embeddinggemma-2:270m"
+
 # retrieval function
 def retrieval(q_vec:np.ndarray, matrix: np.ndarray, k: int) -> np.ndarray:
     # we are using @ to dot product a matrix with a vector and storing our scores
@@ -20,6 +23,13 @@ def find_gold_index(chunk_list:list, span:str) -> int: # must be called with a l
         if span in chunk: # searching
             return index # returning the index
     raise ValueError(f"span not found in any of chunks: {span}") # in case a span is not found in any of the chunks
+
+# after checking hit@1, i've seen that some of the results were actually close
+# so, i wanted to check hit@3 and hit@5 too. to not repeat myself over and over again,
+# i decided to write a function to check hits
+
+def hit_check(indexes: list, chunk_list:list, span:str, k:int) -> bool:
+    return any(span in chunk_list[idx] for idx in indexes[:k])
 
 if __name__ == "__main__":
 
@@ -53,12 +63,16 @@ if __name__ == "__main__":
     texts, chunks = load_chunks()
     chunk_embeddings = build_embeddings(chunks, MODEL)
 
-    # a dict to store how many hits we have
-    hit_count = {}
+    # dicts to store hit counts for hit@1, hit@3 and hit@5
+    hits = {
+        1: {},
+        3: {},
+        5: {}
+    }
 
     # now we are using our top-k retrieval function
     # we use our dictionary to get the question and its language
-    # then for each question, we are calculation top 5 chunks 
+    # then for each question, we are calculating top 5 chunks 
     # in that language
     for i, question in enumerate(questions):
         # getting the data from our dict to check them
@@ -68,14 +82,16 @@ if __name__ == "__main__":
         full_q = questions[i]["question"]
         # using our retrieval function to get scores for each question-chunk pair
         top_k_results = retrieval(question_vectors[i],chunk_embeddings[lang], 5)
-        # checking if top 1 chunk has the answer span in it
-        if answer_span in chunks[lang][top_k_results[0]]:
-            hit_count[lang] = hit_count.get(lang, 0) + 1
-        else:
+        # checking if top 1, 3, 5 chunks have the answer span in it
+        for k in (1, 3, 5):
+            if hit_check(top_k_results, chunks[lang], answer_span, k):
+                hits[k][lang] = hits[k].get(lang, 0) + 1
+
+        if not hit_check(top_k_results, chunks[lang], answer_span, 1):
             distance = abs(top_k_results[0] - find_gold_index(chunks[lang], answer_span))
             print(f"for {lang} the question (id:{question_id}) {full_q} was not a hit")
             print(f"the chunk hit's first 100 chars was {chunks[lang][top_k_results[0]]}")
             print(f"distance to real chunk is: {distance} ")
-
-    print(hit_count)
+        
+    print(hits)
 
